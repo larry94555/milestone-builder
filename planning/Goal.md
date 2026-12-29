@@ -67,7 +67,7 @@ For each project the application is used on:
 
 For Larry to answer:
 
-1. **Do the projects it runs follow this repository's planning rules?** [planning.md](planning.md) and [pr_policy.md](pr_policy.md) describe a similar process with two differences: only the owner merges, and the features and the roadmap are separate PRs.
+1. **Do the projects it runs follow this repository's planning rules?** *Working reading, to confirm or correct:* yes, they follow [planning.md](planning.md) and [pr_policy.md](pr_policy.md), with one exception from the write-up: Claude merges a non-milestone PR once ChatGPT posts LGTM. The exception is only for projects the application runs. In this repository Larry merges every PR and Claude never does (Larry, 2026-12-28).
 2. **Who merges the goal, proposal, features and roadmap PRs?** The write-up gives merge rules only for non-milestone and milestone PRs. It also doesn't say whether accepting the proposal means merging its PR.
 3. **Does ChatGPT review the milestone PR before the user merges it?** And what does that PR contain, given that the PRs before it are already merged?
 4. **When does a PR need the user?** For example, when Claude disagrees with a comment, or after a number of rounds without LGTM.
