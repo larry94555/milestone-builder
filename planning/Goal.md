@@ -91,7 +91,7 @@ Two rules are already stated for it: Claude may merge a non-milestone PR only af
 
 ### Policy files
 
-Each project has its own copy of the policy files. When the user changes them, the change applies only to that project.
+A new project starts with `planning.md` and `pr_policy.md`. Each project has its own copy of them. When the user changes them, the change applies only to that project.
 
 ## Outputs
 
@@ -120,12 +120,8 @@ On Larry's laptop: the list of projects.
 
 ## Feasibility notes and open questions
 
-For Larry to answer:
-
-1. **Which policy files does a new project start with?** Recommended by Claude, not decided: `planning.md` and `pr_policy.md`. [gates.md](gates.md) holds one application's results, and `Flow.md` describes Milestone Builder itself.
-
 For the proposal to answer:
 
-2. **May the application use each subscription this way, and how?** `gates.md` records a reading of Anthropic's terms for a different application. This one needs its own, for both Claude and ChatGPT.
-3. **Do the usage limits of both plans allow the review loops,** including with several projects running at once?
-4. **How does the first PR work if the repository the user names is empty?** GitHub needs a commit on `main` before a PR can be opened against it.
+1. **May the application use each subscription this way, and how?** This needs a reading of the current terms for both Claude and ChatGPT.
+2. **Do the usage limits of both plans allow the review loops,** including with several projects running at once?
+3. **How does the first PR work if the repository the user names is empty?** GitHub needs a commit on `main` before a PR can be opened against it.
