@@ -4,6 +4,10 @@ This file says what the project is trying to do, in Larry's terms. It is written
 
 In this file, "the user" is the person using the application, who is always Larry. "LGTM" is the message ChatGPT posts on a PR when it has no further comments.
 
+## Where these rules apply
+
+The application can merge PRs in the **projects it supports**, using the rules in this file. Those rules **do not apply to PRs in this repository**, where Milestone Builder itself is built. Here [pr_policy.md](pr_policy.md) applies: Larry merges every PR, and Claude never does. (Larry, 2026-12-28)
+
 ## Why this project exists
 
 To take a project from an idea to merged milestones through a series of pull requests, with Claude writing, ChatGPT reviewing, and the user stepping in only where a decision is theirs.
@@ -67,7 +71,7 @@ For each project the application is used on:
 
 For Larry to answer:
 
-1. **Do the projects it runs follow this repository's planning rules?** *Working reading, to confirm or correct:* yes, they follow [planning.md](planning.md) and [pr_policy.md](pr_policy.md), with one exception from the write-up: Claude merges a non-milestone PR once ChatGPT posts LGTM. The exception is only for projects the application runs. In this repository Larry merges every PR and Claude never does (Larry, 2026-12-28).
+1. **Apart from merging, do supported projects follow this repository's planning rules?** *Working reading, to confirm or correct:* yes, they use [planning.md](planning.md) and [pr_policy.md](pr_policy.md), with the merge rules in this file in place of the ones there.
 2. **Who merges the goal, proposal, features and roadmap PRs?** The write-up gives merge rules only for non-milestone and milestone PRs. It also doesn't say whether accepting the proposal means merging its PR.
 3. **Does ChatGPT review the milestone PR before the user merges it?** And what does that PR contain, given that the PRs before it are already merged?
 4. **When does a PR need the user?** For example, when Claude disagrees with a comment, or after a number of rounds without LGTM.
